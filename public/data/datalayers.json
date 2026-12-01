@@ -2,7 +2,7 @@
   {
     "name": "Jarkus raaien 2D",
     "layertype": "mapbox-layer-group",
-    "active": false,
+    "active": true,
     "configurableDataSelection": true,
     "legendcolors": [
       "hsl(250, 90%, 54%)",
@@ -138,7 +138,7 @@
     "layertype": "mapbox-layer-group",
     "sourceUrl": "https://opendap.deltares.nl/thredds/dodsC/opendap/rijkswaterstaat/suppleties/nourishments.nc.html",
     "infosourceUrl": "Klik hier om te kijken naar de suppletiedataset",
-    "active": false,
+    "active": true,
     "legendlabels": [
       "Strand",
       "Vooroever",
@@ -339,7 +339,7 @@
     "layertype": "mapbox-layer-group",
     "sourceUrl": "https://opendap.deltares.nl/thredds/dodsC/opendap/rijkswaterstaat/BKL_TKL_MKL/BKL_TKL_TND.nc.html",
     "infosourceUrl": "Klik hier om te kijken naar de dataset van BKL",
-    "active": false,
+    "active": true,
     "legendlabels": [
       "BKL 1992",
       "BKL 2001",
@@ -368,7 +368,7 @@
           "line-width": 2
         },
         "label": "BKL 1992",
-        "active": true
+        "active": false
       },
       {
         "id": "bkl2001",
@@ -383,7 +383,7 @@
           "line-width": 2
         },
         "label": "BKL 2001",
-        "active": true
+        "active": false
       },
       {
         "id": "bkl2012",
@@ -398,7 +398,7 @@
           "line-width": 2
         },
         "label": "BKL 2012",
-        "active": true
+        "active": false
       },
       {
         "id": "bkl2017",
@@ -413,7 +413,7 @@
           "line-width": 2
         },
         "label": "BKL 2017",
-        "active": true
+        "active": false
       },
       {
         "id": "bkl2023",

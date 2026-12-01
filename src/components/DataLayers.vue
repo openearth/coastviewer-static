@@ -164,13 +164,17 @@ export default {
           layer.data.forEach((sublayer, index) => {
             if (!this.map.getLayer(sublayer.id)) {
               this.map.addLayer(sublayer)
-              this.map.setLayoutProperty(sublayer.id, 'visibility', 'none')
+              // Respect layer/sublayer active flags so defaults from datalayers.json are visible on startup
+              const checkSubLayer = _.has(sublayer, 'active') ? sublayer.active : true
+              const visibility = (layer.active && checkSubLayer) ? 'visible' : 'none'
+              this.map.setLayoutProperty(sublayer.id, 'visibility', visibility)
             }
           })
         } else if (layer.layertype === 'mapbox-layer') {
           if (!this.map.getLayer(layer.id)) {
             this.map.addLayer(layer)
-            this.map.setLayoutProperty(layer.id, 'visibility', 'none')
+            const visibility = layer.active ? 'visible' : 'none'
+            this.map.setLayoutProperty(layer.id, 'visibility', visibility)
           }
         }
       })

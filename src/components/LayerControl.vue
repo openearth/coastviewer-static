@@ -19,7 +19,13 @@
   <div class="layer-div">
     <draggable class="draggable" v-model="menulayers" @start="drag=true" @end="drag=false; sortLayers()">
       <v-list three-line dense pt-0 v-for="layer in layers" :key="layer.id" class="pa-0">
-        <v-list-group v-if="layer.configurableDataSelection || layer.minmaxfactor" class="pa-0" @mouseenter="layer.name === 'Jarkus raaien 2D' ? handleJarkusHover(layer, true) : null" @mouseleave="layer.name === 'Jarkus raaien 2D' ? handleJarkusHover(layer, false) : null">
+        <v-list-group
+          v-if="layer.configurableDataSelection || layer.minmaxfactor"
+          class="pa-0"
+          :value="layer.active"
+          @mouseenter="layer.name === 'Jarkus raaien 2D' ? handleJarkusHover(layer, true) : null"
+          @mouseleave="layer.name === 'Jarkus raaien 2D' ? handleJarkusHover(layer, false) : null"
+        >
                 <template v-slot:activator>
                   <v-list-item-icon class="mx-0">
                     <v-switch @click.stop="handleSwitchAndExpand($event, layer)" @change="toggleLayers(layer)" v-model="layer.active"></v-switch>
