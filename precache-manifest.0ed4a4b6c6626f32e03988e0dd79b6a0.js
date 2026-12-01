@@ -1,14 +1,14 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "5172da98415127a82050",
-    "url": "/coastviewer-static/css/app.7e1594d3.css"
+    "revision": "f66544ae18812d76a02b",
+    "url": "/coastviewer-static/css/app.9486a851.css"
   },
   {
     "revision": "6026e4d98c9ba54ef6a2",
     "url": "/coastviewer-static/css/chunk-vendors.0b984ad5.css"
   },
   {
-    "revision": "8f5420e00f6559bf3d4457aa224143c2",
+    "revision": "0aa85ac9f23f00b58d9a92a078aec861",
     "url": "/coastviewer-static/data/datalayers.json"
   },
   {
@@ -52,12 +52,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/coastviewer-static/img/satellite.db703ffc.png"
   },
   {
-    "revision": "01279cc9402651dd7e937e62f65fd14a",
+    "revision": "8e172415d9b8b8bf8e571a384265d4b0",
     "url": "/coastviewer-static/index.html"
   },
   {
-    "revision": "5172da98415127a82050",
-    "url": "/coastviewer-static/js/app.b40438be.js"
+    "revision": "f66544ae18812d76a02b",
+    "url": "/coastviewer-static/js/app.43eea2cb.js"
   },
   {
     "revision": "6026e4d98c9ba54ef6a2",
