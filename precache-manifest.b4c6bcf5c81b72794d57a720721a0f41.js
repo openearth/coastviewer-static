@@ -1,6 +1,6 @@
 self.__precacheManifest = (self.__precacheManifest || []).concat([
   {
-    "revision": "f66544ae18812d76a02b",
+    "revision": "350c8c839bd33bb3a848",
     "url": "/coastviewer-static/css/app.9486a851.css"
   },
   {
@@ -52,12 +52,12 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/coastviewer-static/img/satellite.db703ffc.png"
   },
   {
-    "revision": "8e172415d9b8b8bf8e571a384265d4b0",
+    "revision": "6f5b5a4c38e8f38583898b0d9e61db97",
     "url": "/coastviewer-static/index.html"
   },
   {
-    "revision": "f66544ae18812d76a02b",
-    "url": "/coastviewer-static/js/app.43eea2cb.js"
+    "revision": "350c8c839bd33bb3a848",
+    "url": "/coastviewer-static/js/app.ece475c9.js"
   },
   {
     "revision": "6026e4d98c9ba54ef6a2",

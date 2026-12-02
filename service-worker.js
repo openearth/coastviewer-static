@@ -14,7 +14,7 @@
 importScripts("https://storage.googleapis.com/workbox-cdn/releases/4.3.1/workbox-sw.js");
 
 importScripts(
-  "/coastviewer-static/precache-manifest.0ed4a4b6c6626f32e03988e0dd79b6a0.js"
+  "/coastviewer-static/precache-manifest.b4c6bcf5c81b72794d57a720721a0f41.js"
 );
 
 workbox.core.setCacheNameDetails({prefix: "coastviewer-static"});
