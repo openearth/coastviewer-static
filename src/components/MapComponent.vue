@@ -32,6 +32,7 @@ import DataSelectionTable from './DataSelectionTable'
 import Vue from 'vue'
 // eslint-disable-next-line
 import MapboxDraw from '@mapbox/mapbox-gl-draw'
+import { resolveTransectId } from '@/utils/jarkusTransectId'
 
 export default {
   name: 'MapComponent',
@@ -245,11 +246,7 @@ export default {
             const metrering = feature.properties.metrering
             const vaknummer = feature.properties.vaknummer
             if (metrering && vaknummer !== undefined) {
-              // Remove last digit from metrering, pad to 6 digits, then prepend vaknummer
-              const metreringStr = String(metrering)
-              const metreringWithoutLastDigit = metreringStr.slice(0, -1)
-              const paddedMetrering = metreringWithoutLastDigit.padStart(6, '0')
-              const transectId = String(vaknummer) + paddedMetrering
+              const transectId = resolveTransectId(vaknummer, metrering)
               const url = `${process.env.VUE_APP_COASTVIEWER_SERVER_URL}/${transectId}`
               window.open(url, '_blank')
               return
