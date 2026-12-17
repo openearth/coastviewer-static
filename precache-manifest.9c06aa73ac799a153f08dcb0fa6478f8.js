@@ -8,7 +8,7 @@ self.__precacheManifest = (self.__precacheManifest || []).concat([
     "url": "/coastviewer-static/css/chunk-vendors.0b984ad5.css"
   },
   {
-    "revision": "0aa85ac9f23f00b58d9a92a078aec861",
+    "revision": "093573548d048239bf5ea98e90fa69f5",
     "url": "/coastviewer-static/data/datalayers.json"
   },
   {
